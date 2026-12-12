@@ -132,6 +132,23 @@ h1,h2,h3,p,a,li,small{overflow-wrap:break-word}
  .orbit{width:30vw;right:-7vw}
 }
 
+
+/* One-tap inventory reveal: show all five elements together */
+.reveal-question{font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.35;color:#3f6474;max-width:650px;margin:2rem 0 1rem}
+.reveal-trigger{display:inline-flex;align-items:center;gap:1rem;border:1px solid #668596;background:transparent;color:#17232c;padding:.9rem 1.15rem;font:800 .68rem var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.reveal-trigger span{font-size:1.1rem;color:#9b674a}
+.reveal-trigger:hover{background:#f5f3ed}
+.reveal-trigger:focus-visible{outline:3px solid var(--copper);outline-offset:4px}
+.reveal-grid[hidden],.reveal-closing[hidden]{display:none!important}
+.reveal-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.reveal-grid .asset{padding:1.4rem 1rem 1.4rem 0;border-right:0;border-bottom:1px solid #aebbb8}
+.reveal-grid .asset:nth-child(3n+2),.reveal-grid .asset:nth-child(3n+3){padding-left:1rem}
+.reveal-grid .asset h3{margin:.7rem 0 .4rem}
+.reveal-grid .asset p{font-size:.82rem;line-height:1.65;color:#53616a;margin:0}
+.reveal-closing{font-family:var(--serif);font-size:clamp(1.4rem,2.5vw,1.9rem);line-height:1.35;color:#3f6474;max-width:720px;margin:2rem 0 0}
+@media(max-width:850px){.reveal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reveal-grid .asset:nth-child(odd){padding-left:0}.reveal-grid .asset:nth-child(even){padding-left:1rem}}
+@media(max-width:600px){.reveal-grid{grid-template-columns:1fr 1fr}.reveal-grid .asset{padding:1rem .6rem 1rem 0}.reveal-grid .asset:nth-child(even){padding-left:.6rem}.reveal-grid .asset h3{font-size:1.25rem}.reveal-grid .asset p{font-size:.76rem}.reveal-trigger{max-width:100%;font-size:.62rem}}
+
 </style>
 </head>
 <body>
@@ -207,12 +224,16 @@ h1,h2,h3,p,a,li,small{overflow-wrap:break-word}
 <section class="inventory" id="five">
  <div class="inner"><p class="kicker">05 · THE INVENTORY</p><h2>What remained<br>was <em>usable.</em></h2>
  <p class="intro">Looking back, the move from industry to academics had already shown that experience could cross institutional boundaries. Taking stock now means recognising what can still be carried forward—not as a guarantee, but as material for the next chapter.</p>
- <div class="assets">
-  <details class="asset"><summary><small>01</small><h3>Experience</h3><span>Open to explore</span></summary><p>What changed: the organisations, roles and contexts in which experience was used.</p><p class="retained">What remained: years of decisions, projects, teams, successes, mistakes and lessons.</p></details>
-  <details class="asset"><summary><small>02</small><h3>Capability</h3><span>Open to explore</span></summary><p>What changed: the problems and responsibilities presented by each new setting.</p><p class="retained">What remained: the ability to understand difficult problems, create structure and work towards practical answers.</p></details>
-  <details class="asset"><summary><small>03</small><h3>Perspective</h3><span>Open to explore</span></summary><p>What changed: the people, institutions and priorities that had to be understood.</p><p class="retained">What remained: a wider view of people, organisations, constraints and competing priorities.</p></details>
-  <details class="asset"><summary><small>04</small><h3>Will</h3><span>Open to explore</span></summary><p>What changed: the direction and form of the next professional chapter.</p><p class="retained">What remained: the willingness to learn again, ask questions and take a step without a guaranteed outcome.</p></details>
+ <p class="reveal-question">A role can end. But what does a person carry forward?</p>
+ <button class="reveal-trigger" id="reveal-trigger" type="button" aria-expanded="false" aria-controls="carry-forward">What did I take with me? <span aria-hidden="true">＋</span></button>
+ <div class="assets reveal-grid" id="carry-forward" hidden aria-live="polite">
+  <article class="asset"><small>01</small><h3>Experience</h3><p>Years of working through complex technical and organisational challenges.</p></article>
+  <article class="asset"><small>02</small><h3>Capability</h3><p>The ability to apply that experience in different settings.</p></article>
+  <article class="asset"><small>03</small><h3>Perspective</h3><p>A broader understanding shaped by industry and academia.</p></article>
+  <article class="asset"><small>04</small><h3>Will</h3><p>The willingness to continue working, learning and contributing.</p></article>
+  <article class="asset"><small>05</small><h3>Possibility</h3><p>The recognition that these assets need not belong to one institution or role.</p></article>
  </div>
+ <p class="reveal-closing" id="reveal-closing" hidden>The position had ended. The capacity to contribute had not.</p>
  <p class="caveat">These are not substitutes for financial security or human support. They are not guarantees. They are starting resources—and they deserve to be put to use.</p>
  </div>
 </section>
@@ -246,6 +267,21 @@ h1,h2,h3,p,a,li,small{overflow-wrap:break-word}
 <footer class="footer"><span>What Remains? · 2026 Year in Review</span><span>Not a finished story. A continuing one. · <a href="assets/project-cover.svg">Project cover</a></span></footer>
 <script>
 (()=> {
+
+ const revealButton=document.getElementById('reveal-trigger');
+ const revealPanel=document.getElementById('carry-forward');
+ const revealClosing=document.getElementById('reveal-closing');
+ if(revealButton&&revealPanel){
+  revealButton.addEventListener('click',()=>{
+   const opening=revealButton.getAttribute('aria-expanded')!=='true';
+   revealButton.setAttribute('aria-expanded',String(opening));
+   revealPanel.hidden=!opening;
+   if(revealClosing)revealClosing.hidden=!opening;
+   revealButton.querySelector('span').textContent=opening?'−':'＋';
+   revealButton.setAttribute('aria-label',opening?'Hide what I took with me':'What did I take with me?');
+  });
+ }
+
  const bar=document.getElementById('bar');
  const navLinks=[...document.querySelectorAll('.nav a')];
  const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
