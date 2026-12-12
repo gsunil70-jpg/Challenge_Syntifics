@@ -105,6 +105,33 @@ a:focus-visible{outline:3px solid var(--copper);outline-offset:4px}
 @media(max-width:600px){.year-review{padding:4.5rem 1.35rem}.timeline{grid-template-columns:1fr;gap:1.8rem;margin-top:2.2rem}.timeline li{padding:.2rem 0 .2rem 1.1rem}.timeline li:before{top:.4rem}.work-card{padding:1.35rem}.work-links{gap:.8rem 1.1rem}.asset summary h3{font-size:1.3rem}}
 @media(prefers-reduced-motion:reduce){.timeline li,.asset{transition:none}}
 
+
+/* Mobile-width and legibility safeguards */
+html,body{max-width:100%;overflow-x:clip}
+main,section,header,footer,nav{min-width:0}
+img,svg,video,canvas{max-width:100%;height:auto}
+h1,h2,h3,p,a,li,small{overflow-wrap:break-word}
+.scene,.emergence,.pivot,.inventory,.reflection,.year-review,.ending{min-width:0}
+.scene>.copy,.emergence>.copy,.year-head,.inventory .inner,.reflection .inner{min-width:0;max-width:100%}
+.hero .hook{max-width:610px;margin:1.15rem 0 0;font-size:.9rem;line-height:1.65;color:#53616a}
+.nav{max-width:100%;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+@media(max-width:600px){
+ .hero{min-height:calc(100svh - 55px);padding:3.5rem 1.25rem 4rem}
+ .hero-copy{width:100%;min-width:0}
+ .hero h1{font-size:clamp(3.35rem,15vw,5rem);letter-spacing:-.085em}
+ .hero .lede{font-size:clamp(1.25rem,5.4vw,1.65rem)}
+ .hero .hook{font-size:.86rem}
+ .copy h2,.emergence .copy h2,.inventory h2,.reflection h2{overflow-wrap:normal}
+ .work-card{width:100%;max-width:100%;min-width:0}
+ .work-links a{overflow-wrap:anywhere}
+}
+@media(orientation:landscape) and (max-height:520px) and (max-width:950px){
+ .hero{min-height:calc(100svh - 55px);padding:2.25rem 6vw;align-items:center}
+ .hero h1{font-size:clamp(2.8rem,7.5vw,4.5rem);margin:1.2rem 0}
+ .hero .lede{font-size:clamp(1.15rem,2.8vw,1.5rem)}
+ .orbit{width:30vw;right:-7vw}
+}
+
 </style>
 </head>
 <body>
