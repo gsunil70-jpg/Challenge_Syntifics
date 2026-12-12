@@ -3,99 +3,168 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#18232d">
-<meta name="description" content="A personal 2026 Year in Review: the emergence of Syntifics and the practice of beginning again with agency.">
-<title>The Art of Beginning Again — 2026</title>
+<meta name="theme-color" content="#17232c">
+<meta name="description" content="A personal reflection on disruption, continuity and choosing to begin again with what remains.">
+<title>What Remains — The Art of Beginning Again</title>
 <style>
-:root{--ink:#18232d;--muted:#66727d;--paper:#f7f5f0;--white:#fffdfa;--blue:#567b91;--copper:#bd805b;--line:#d9d8d2;--night:#18232d;--soft:#e9e8e1;--serif:Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid var(--copper);outline-offset:4px}.skip{position:absolute;left:1rem;top:-5rem;background:white;padding:.7rem;z-index:20}.skip:focus{top:1rem}
-.top{display:flex;justify-content:space-between;align-items:center;padding:1.1rem clamp(1.2rem,5vw,5rem);border-bottom:1px solid var(--line);font-size:.68rem;letter-spacing:.15em;text-transform:uppercase}.top strong{font-size:.85rem;letter-spacing:.18em}.top span{color:var(--muted)}
-.progress{height:3px;position:sticky;top:0;z-index:10;background:#e2e0d9}.progress i{display:block;height:100%;width:0;background:var(--copper)}
-.hero{min-height:calc(100svh - 60px);position:relative;display:grid;align-items:center;overflow:hidden;padding:clamp(4rem,9vw,8rem) max(7vw,calc((100vw - 1180px)/2));background:linear-gradient(125deg,#efeee8 0%,#f8f6f1 55%,#e5e8e6 100%)}
-.hero-copy{max-width:760px;position:relative;z-index:2}.kicker{font-size:.65rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}.year{margin:2.8rem 0 .6rem;color:var(--copper);font-weight:800;letter-spacing:.25em;font-size:1.15rem}.hero h1{font-size:clamp(3.8rem,9.2vw,8.3rem);line-height:.92;letter-spacing:-.085em;font-weight:600;margin:0 0 1.7rem}.hero h1 em{font-family:var(--serif);font-weight:400;color:var(--blue);letter-spacing:-.07em}.lede{font-family:var(--serif);font-size:clamp(1.3rem,2.6vw,2rem);line-height:1.35;max-width:560px}.sublede{max-width:440px;color:var(--muted);font-size:.9rem}.enter{display:inline-flex;gap:1rem;margin-top:2rem;padding-bottom:.45rem;border-bottom:1px solid var(--ink);text-decoration:none;font-size:.68rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.enter b{color:var(--copper)}.shape{position:absolute;right:-7vw;top:50%;transform:translateY(-50%);width:min(52vw,670px);aspect-ratio:1;border:1px solid #b9c5c6;border-radius:50%;opacity:.65}.shape:before,.shape:after{content:"";position:absolute;border:1px solid #b9c5c6;border-radius:50%;inset:13%}.shape:after{inset:27%}.shape .seed{position:absolute;width:12%;aspect-ratio:1;border-radius:50%;background:var(--blue);top:44%;left:44%;box-shadow:0 0 0 22px #567b9117,0 0 0 58px #567b910b}
-.nav{position:sticky;top:3px;z-index:8;display:flex;gap:2rem;justify-content:center;overflow:auto;background:var(--night);color:#e8e8e2;padding:.85rem 1rem;scrollbar-width:none}.nav a{white-space:nowrap;text-decoration:none;font-size:.62rem;letter-spacing:.1em;color:#cbd1d2}.nav a b{color:#d69b76;margin-right:.35rem}
-.chapter{display:grid;grid-template-columns:110px minmax(0,720px) 1fr;gap:clamp(1rem,4vw,4rem);padding:clamp(5rem,10vw,9rem) max(7vw,calc((100vw - 1180px)/2));min-height:560px;align-items:start}.num{font-size:.7rem;letter-spacing:.14em;color:var(--copper);font-weight:850}.num small{display:block;margin-top:.5rem;color:var(--muted);font-size:.56rem;line-height:1.6;letter-spacing:.15em}.copy h2,.dark h2,.closing h2{font-size:clamp(2.8rem,6vw,5.5rem);line-height:1.02;letter-spacing:-.075em;font-weight:600;margin:1.2rem 0 2rem}.copy h2 em{font-family:var(--serif);font-weight:400;color:var(--blue)}.copy p:not(.kicker){max-width:670px;color:#56616a;font-size:1.02rem}.pull{font-family:var(--serif);font-size:1.35rem!important;line-height:1.5;color:var(--blue)!important;margin-top:2.2rem}.side{align-self:end;justify-self:end;max-width:170px;margin-top:13rem;color:#89949a;font-size:.6rem;letter-spacing:.16em;font-weight:800;line-height:1.8}.side:before{content:"";display:block;width:36px;height:2px;background:var(--copper);margin-bottom:1rem}
-.chapter.alt{background:#e9e8e1}.chapter.alt .copy h2 em{color:#8b9c9f}
-.dark{background:var(--night);color:#f3f2ed;padding:clamp(5rem,10vw,9rem) max(7vw,calc((100vw - 1180px)/2))}.dark .kicker{color:#d69b76}.dark h2 em{font-family:var(--serif);font-weight:400;color:#a9c0c5}.dark .intro{max-width:700px;color:#c6cdd0;font-size:1.05rem}.pillars{display:grid;grid-template-columns:repeat(4,1fr);margin-top:3rem;border-top:1px solid #ffffff30;border-bottom:1px solid #ffffff30}.pillar{padding:1.5rem 1.2rem 1.6rem 0;border-right:1px solid #ffffff24}.pillar+.pillar{padding-left:1.2rem}.pillar:last-child{border:0}.pillar small{color:#d69b76;letter-spacing:.14em}.pillar h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;margin:1rem 0 .5rem}.pillar p{color:#c6cdd0;font-size:.82rem;line-height:1.7;margin:0}.dark .outro{font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,1.9rem);max-width:760px;margin-top:2.6rem}
-.interlude{background:#dfe6e5;padding:clamp(5rem,10vw,9rem) max(7vw,calc((100vw - 1180px)/2));position:relative;overflow:hidden}.interlude .inner{max-width:760px;position:relative;z-index:1}.interlude h2{font-size:clamp(2.6rem,5.5vw,4.8rem);line-height:1.04;letter-spacing:-.07em;margin:1.4rem 0 2rem}.interlude h2 em{font-family:var(--serif);font-weight:400;color:#6d8992}.interlude p:not(.kicker){color:#55636b}.interlude .note{font-family:var(--serif);font-size:1.25rem;color:#35576a;margin-top:2rem}.rings{position:absolute;width:420px;height:420px;border:1px solid #aebfbe;border-radius:50%;right:-180px;bottom:-190px}.rings:before,.rings:after{content:"";position:absolute;border:1px solid #aebfbe;border-radius:50%;inset:16%}.rings:after{inset:32%}
-.closing{background:#111b23;color:#f4f2ec;text-align:center;padding:clamp(6rem,12vw,11rem) 1.4rem}.closing .kicker{color:#d69b76}.closing h2{font-size:clamp(3.2rem,8vw,7.4rem);margin:2rem 0 .6rem}.closing .final{font-family:var(--serif);font-size:clamp(2rem,5vw,4.2rem);color:#b8cbd0;margin:0}.closing .final em{color:#d69b76}.closing hr{border:0;width:48px;height:1px;background:#d69b76;margin:3rem auto 1.5rem}.closing small{font-size:.62rem;letter-spacing:.17em;color:#aeb9bd}.footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.2rem clamp(1.2rem,5vw,5rem);font-size:.66rem;background:#0b1218;color:#9eaaae}
-@media(max-width:850px){.shape{right:-20vw;opacity:.42}.chapter{grid-template-columns:75px 1fr;padding-inline:6vw}.side{display:none}.dark,.interlude{padding-inline:6vw}.pillars{grid-template-columns:repeat(2,1fr)}.pillar:nth-child(2){border-right:0}.pillar:nth-child(3){border-top:1px solid #ffffff24}.pillar:nth-child(4){border-top:1px solid #ffffff24}}
-@media(max-width:600px){.top{padding:1rem 1.1rem}.hero{padding:4.5rem 1.35rem 5rem;min-height:730px;align-items:start}.hero h1{font-size:clamp(3.5rem,16vw,5.3rem)}.shape{width:300px;right:-130px;top:auto;bottom:0;transform:none;opacity:.35}.nav{justify-content:flex-start;gap:1.4rem}.chapter{display:block;padding:4.5rem 1.35rem;min-height:0}.num{margin-bottom:2.5rem}.copy h2{font-size:clamp(2.8rem,13vw,4.2rem)}.copy p:not(.kicker){font-size:.96rem}.dark,.interlude{padding:4.5rem 1.35rem}.pillars{grid-template-columns:1fr 1fr}.pillar{padding:1.2rem .7rem 1.3rem 0}.pillar+.pillar{padding-left:.7rem}.pillar:nth-child(odd){padding-left:0}.pillar:nth-child(even){border-right:0}.pillar h3{font-size:1.3rem}.pillar p{font-size:.78rem}.interlude h2{font-size:clamp(2.5rem,11vw,3.8rem)}.closing h2{font-size:clamp(3.1rem,14vw,5rem)}.footer{display:grid;gap:.4rem}}
+:root{--ink:#17232c;--muted:#65727a;--paper:#f5f3ed;--white:#fbfaf6;--blue:#668596;--copper:#bd805b;--line:#d8d7d0;--night:#17232c;--pale:#e5e9e6;--serif:Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--copper);outline-offset:4px}
+.skip{position:absolute;left:1rem;top:-5rem;background:white;padding:.7rem;z-index:30}.skip:focus{top:1rem}
+.top{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1.2rem,5vw,5rem);border-bottom:1px solid var(--line);font-size:.65rem;letter-spacing:.16em;text-transform:uppercase}
+.top strong{font-size:.78rem;letter-spacing:.2em}.top span{color:var(--muted)}
+.progress{height:3px;position:sticky;top:0;z-index:20;background:#e2e0d9}.progress i{display:block;height:100%;width:0;background:var(--copper)}
+.hero{min-height:calc(100svh - 55px);display:grid;align-items:center;position:relative;overflow:hidden;padding:clamp(4rem,9vw,8rem) max(7vw,calc((100vw - 1160px)/2));background:linear-gradient(125deg,#e9e9e2 0%,#f8f6f0 58%,#dfe6e4 100%)}
+.hero-copy{max-width:790px;position:relative;z-index:2}
+.kicker{font-size:.64rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.hero .kicker{max-width:420px}
+.hero h1{font-size:clamp(4rem,10vw,9rem);line-height:.88;letter-spacing:-.09em;font-weight:600;margin:2rem 0 1.8rem}
+.hero h1 em{font-family:var(--serif);font-weight:400;color:var(--blue);letter-spacing:-.075em}
+.hero .lede{font-family:var(--serif);font-size:clamp(1.35rem,2.5vw,2rem);line-height:1.35;max-width:610px;margin:0}
+.hero .support{font-size:.86rem;color:var(--muted);max-width:440px;margin-top:1.4rem}
+.enter{display:inline-flex;gap:1rem;margin-top:2rem;padding-bottom:.4rem;border-bottom:1px solid var(--ink);text-decoration:none;font-size:.65rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.enter b{color:var(--copper)}
+.orbit{position:absolute;width:min(48vw,620px);aspect-ratio:1;border:1px solid #9eafb0;border-radius:50%;right:-5vw;top:50%;transform:translateY(-50%);opacity:.62}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #9eafb0;border-radius:50%;inset:15%}.orbit:after{inset:31%}
+.orbit i{position:absolute;width:10%;aspect-ratio:1;border-radius:50%;background:var(--blue);top:45%;left:45%;box-shadow:0 0 0 22px #66859618,0 0 0 55px #6685960d}
+.nav{position:sticky;top:3px;z-index:15;display:flex;gap:1.8rem;justify-content:center;overflow:auto;background:var(--night);color:#e8e8e2;padding:.8rem 1rem;scrollbar-width:none}
+.nav a{white-space:nowrap;text-decoration:none;font-size:.6rem;letter-spacing:.1em;color:#cbd1d2}.nav a b{color:#d69b76;margin-right:.35rem}
+.scene{display:grid;grid-template-columns:100px minmax(0,720px) 1fr;gap:clamp(1rem,4vw,4rem);padding:clamp(5rem,10vw,9rem) max(7vw,calc((100vw - 1160px)/2));min-height:540px;align-items:start}
+.index{font-size:.68rem;letter-spacing:.15em;color:var(--copper);font-weight:850}.index small{display:block;margin-top:.45rem;color:var(--muted);font-size:.55rem;line-height:1.6;letter-spacing:.14em}
+.copy h2,.pivot h2,.reflection h2,.ending h2{font-size:clamp(2.8rem,6vw,5.4rem);line-height:1;letter-spacing:-.075em;font-weight:600;margin:1.2rem 0 2rem}
+.copy h2 em,.pivot h2 em,.reflection h2 em{font-family:var(--serif);font-weight:400;color:var(--blue)}
+.copy p:not(.kicker){max-width:680px;color:#56616a;font-size:1rem}
+.copy .pull{font-family:var(--serif);font-size:1.4rem!important;line-height:1.45;color:var(--blue)!important;margin-top:2.2rem}
+.aside{align-self:end;justify-self:end;max-width:165px;margin-top:13rem;color:#89949a;font-size:.58rem;letter-spacing:.15em;font-weight:800;line-height:1.8}.aside:before{content:"";display:block;width:34px;height:2px;background:var(--copper);margin-bottom:1rem}
+.scene.soft{background:#e9e8e1}.scene.soft .copy h2 em{color:#84999e}
+.pivot{background:var(--night);color:#f4f2ec;padding:clamp(5.5rem,11vw,10rem) max(7vw,calc((100vw - 1160px)/2));position:relative;overflow:hidden}
+.pivot .kicker{color:#d69b76}.pivot h2 em{color:#afc4c9}.pivot .statement{font-family:var(--serif);font-size:clamp(1.6rem,3.4vw,2.7rem);line-height:1.3;max-width:850px;margin:2.4rem 0;color:#e8e8e2}
+.pivot .detail{max-width:670px;color:#c2cbd0;font-size:.98rem}
+.pivot .rule{width:55px;height:1px;background:var(--copper);margin:2.5rem 0}
+.pivot .ghost{position:absolute;right:-100px;bottom:-230px;width:470px;aspect-ratio:1;border:1px solid #ffffff20;border-radius:50%}.pivot .ghost:before,.pivot .ghost:after{content:"";position:absolute;inset:15%;border:1px solid #ffffff20;border-radius:50%}.pivot .ghost:after{inset:30%}
+.inventory{background:#e0e7e5;padding:clamp(5rem,10vw,9rem) max(7vw,calc((100vw - 1160px)/2))}
+.inventory .inner{max-width:940px}.inventory h2{font-size:clamp(2.8rem,6vw,5.2rem);line-height:1;letter-spacing:-.075em;margin:1.2rem 0 1.5rem}.inventory h2 em{font-family:var(--serif);font-weight:400;color:#668596}
+.inventory .intro{max-width:700px;color:#53616a}
+.assets{display:grid;grid-template-columns:repeat(4,1fr);margin-top:3rem;border-top:1px solid #aebbb8;border-bottom:1px solid #aebbb8}
+.asset{padding:1.4rem 1.1rem 1.5rem 0;border-right:1px solid #aebbb8}.asset+.asset{padding-left:1.1rem}.asset:last-child{border:0}
+.asset small{font-size:.6rem;color:#9b674a;letter-spacing:.15em;font-weight:800}.asset h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin:.7rem 0 .4rem}.asset p{font-size:.8rem;line-height:1.65;color:#53616a;margin:0}
+.inventory .caveat{font-family:var(--serif);font-size:1.25rem;color:#3f6474;max-width:750px;margin-top:2.5rem}
+.reflection{padding:clamp(5rem,10vw,9rem) max(7vw,calc((100vw - 1160px)/2));background:#f8f6f0;position:relative;overflow:hidden}
+.reflection .inner{max-width:760px;position:relative;z-index:1}.reflection h2 em{color:#668596}.reflection p:not(.kicker){color:#56616a}.reflection .thought{font-family:var(--serif);font-size:1.3rem;color:#466779;margin-top:2rem}
+.reflection .rings{position:absolute;width:430px;aspect-ratio:1;border:1px solid #c6cfca;border-radius:50%;right:-190px;bottom:-210px}.reflection .rings:before,.reflection .rings:after{content:"";position:absolute;inset:16%;border:1px solid #c6cfca;border-radius:50%}.reflection .rings:after{inset:32%}
+.emergence{display:grid;grid-template-columns:100px minmax(0,720px) 1fr;gap:clamp(1rem,4vw,4rem);padding:clamp(5rem,10vw,9rem) max(7vw,calc((100vw - 1160px)/2));background:#e9e8e1}
+.emergence .copy h2 em{font-family:var(--serif);font-weight:400;color:#668596}
+.emergence .copy p:not(.kicker){max-width:680px;color:#56616a;font-size:1rem}
+.emergence .pull{font-family:var(--serif);font-size:1.4rem;color:#668596;margin-top:2rem}
+.ending{background:#111b23;color:#f4f2ec;text-align:center;padding:clamp(6rem,12vw,11rem) 1.4rem}
+.ending .kicker{color:#d69b76}.ending h2{font-size:clamp(3.2rem,8vw,7.3rem);margin:2rem 0 .7rem}.ending .last{font-family:var(--serif);font-size:clamp(1.8rem,4.5vw,3.8rem);line-height:1.25;color:#b8cbd0;max-width:850px;margin:0 auto}.ending .last em{color:#d69b76}.ending hr{border:0;width:48px;height:1px;background:#d69b76;margin:3rem auto 1.5rem}.ending small{font-size:.6rem;letter-spacing:.17em;color:#aeb9bd}
+.footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.1rem clamp(1.2rem,5vw,5rem);font-size:.63rem;background:#0b1218;color:#9eaaae}
+@media(max-width:850px){.orbit{right:-19vw;opacity:.4}.scene,.emergence{grid-template-columns:72px 1fr;padding-inline:6vw}.aside{display:none}.pivot,.inventory,.reflection{padding-inline:6vw}.assets{grid-template-columns:repeat(2,1fr)}.asset:nth-child(2){border-right:0}.asset:nth-child(3),.asset:nth-child(4){border-top:1px solid #aebbb8}}
+@media(max-width:600px){.top{padding:1rem 1.1rem}.hero{min-height:720px;padding:4.5rem 1.35rem 5rem;align-items:start}.hero h1{font-size:clamp(3.7rem,16vw,5.3rem)}.orbit{width:290px;right:-135px;top:auto;bottom:-35px;transform:none;opacity:.34}.nav{justify-content:flex-start;gap:1.35rem}.scene,.emergence{display:block;padding:4.5rem 1.35rem;min-height:0}.index{margin-bottom:2.4rem}.copy h2,.emergence .copy h2{font-size:clamp(2.8rem,13vw,4.1rem)}.copy p:not(.kicker),.emergence .copy p:not(.kicker){font-size:.96rem}.pivot,.inventory,.reflection{padding:4.5rem 1.35rem}.assets{grid-template-columns:1fr 1fr}.asset{padding:1.1rem .7rem 1.2rem 0}.asset+.asset{padding-left:.7rem}.asset:nth-child(odd){padding-left:0}.asset h3{font-size:1.3rem}.asset p{font-size:.76rem}.inventory h2,.reflection h2{font-size:clamp(2.7rem,12vw,3.8rem)}.ending h2{font-size:clamp(3rem,14vw,4.8rem)}.footer{display:grid;gap:.4rem}}
+@media(orientation:landscape) and (max-height:520px) and (max-width:950px){.hero{min-height:560px;padding-top:3rem;padding-bottom:3rem}.hero h1{font-size:clamp(3.2rem,8vw,5rem)}.orbit{width:36vw;right:-8vw}.scene,.emergence{padding-top:3.5rem;padding-bottom:3.5rem}.pivot,.inventory,.reflection{padding-top:3.5rem;padding-bottom:3.5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <a class="skip" href="#story">Skip to story</a>
-<header class="top"><strong>SYNTIFICS <span style="font-weight:400">· 2026</span></strong><span>A year in reflection</span></header>
+<header class="top"><strong>A PERSONAL REFLECTION <span>· 2026</span></strong><span>A continuing journey</span></header>
 <div class="progress" aria-hidden="true"><i id="bar"></i></div>
 <main id="story">
 <section class="hero">
  <div class="hero-copy">
-  <p class="kicker">A year of change · A continuing journey</p>
-  <p class="year">20—26</p>
-  <h1>The Art of<br><em>Beginning Again</em></h1>
-  <p class="lede">The year an idea took shape—not because everything was certain, but because something could still be done.</p>
-  <p class="sublede">A personal 2026 reflection on professional change, capability, agency and the birth of Syntifics.</p>
-  <a class="enter" href="#one">Step into the story <b>↓</b></a>
- </div><div class="shape" aria-hidden="true"><span class="seed"></span></div>
+  <p class="kicker">A story about change, continuity and choice</p>
+  <h1>What<br><em>Remains?</em></h1>
+  <p class="lede">I had built a life through work. Then life changed the terms. The question was no longer only how to return—but what could be built from here.</p>
+  <p class="support">The art of beginning again is not the art of pretending nothing was lost. It is learning to see what is still possible.</p>
+  <a class="enter" href="#one">Enter the story <b>↓</b></a>
+ </div><div class="orbit" aria-hidden="true"><i></i></div>
 </section>
-<nav class="nav" aria-label="Story chapters"><a href="#one"><b>01</b> The ground</a><a href="#two"><b>02</b> The interruption</a><a href="#three"><b>03</b> What remained</a><a href="#four"><b>04</b> A different design</a><a href="#five"><b>05</b> The beginning</a></nav>
-<section class="chapter" id="one">
- <div class="num">01<small>THE CONTEXT</small></div>
- <div class="copy"><p class="kicker">Before the turning point</p><h2>There was a life<br>built through <em>work.</em></h2>
- <p>Years of learning, solving problems, leading teams and taking responsibility had built a professional life with substance. There were resources, meaningful work and the ability to meet obligations—a good life, received with gratitude and, as I see it, by God's grace.</p>
- <p>This is not a story that dismisses what came before. The years of stability mattered. The work mattered. The people and opportunities mattered.</p>
- <p class="pull">A foundation is not the same thing as a guarantee. But it is still a foundation.</p></div><aside class="side">A HISTORY OF<br>LEARNING, WORK<br>AND CONTRIBUTION</aside>
+<nav class="nav" aria-label="Story chapters"><a href="#one"><b>01</b> The life</a><a href="#two"><b>02</b> The break</a><a href="#three"><b>03</b> The return</a><a href="#pivot"><b>04</b> The question</a><a href="#five"><b>05</b> What remained</a><a href="#six"><b>06</b> The choice</a></nav>
+
+<section class="scene" id="one">
+ <div class="index">01<small>THE LIFE</small></div>
+ <div class="copy"><p class="kicker">Before anything changed</p><h2>There was enough<br>to feel <em>grounded.</em></h2>
+ <p>For many years, life had a recognisable shape. Work brought responsibility and purpose. Experience accumulated. There were resources to meet obligations, opportunities to learn and people with whom to build something worthwhile.</p>
+ <p>I was fortunate. I had enough—not because life owed it to me, but because of work, relationships, opportunity and, as I have always felt, God's grace.</p>
+ <p>That life was real. I do not need to diminish it to make the later chapters meaningful.</p>
+ <p class="pull">I knew what it meant to build a life. I had not yet learned how quickly its familiar structure could change.</p></div>
+ <aside class="aside">A LIFE OF WORK,<br>RESPONSIBILITY<br>AND GRATITUDE</aside>
 </section>
-<section class="chapter alt" id="two">
- <div class="num">02<small>THE INTERRUPTION</small></div>
- <div class="copy"><p class="kicker">When the expected changed</p><h2>Life interrupted.<br>Capability did <em>not.</em></h2>
- <p>A car accident was followed by the loss of employment during recovery. The interruption carried physical, professional and financial consequences. It demanded patience and adjustment at a time when the next step was not obvious.</p>
- <p>Later, academia became another meaningful chapter: teaching, leadership, institutional work and a different way to contribute. Then, in August 2026, that employment chapter closed as well.</p>
- <p>These events were difficult. They were not evidence of foolishness, personal failure or an absence of effort. Nor do they need to be turned into a neat inspirational lesson to be worth telling.</p>
- <p class="pull">Circumstances can change a person's position without defining the person's worth.</p></div><aside class="side">AN INTERRUPTION<br>IS AN EVENT—<br>NOT AN IDENTITY</aside>
+
+<section class="scene soft" id="two">
+ <div class="index">02<small>THE BREAK</small></div>
+ <div class="copy"><p class="kicker">The first interruption</p><h2>One event changed<br>the shape of <em>things.</em></h2>
+ <p>A car accident interrupted the life I knew. During the period of recovery, I also lost my job. Physical recovery and professional uncertainty arrived together.</p>
+ <p>It was not simply a change of employment. The routines, expectations and sense of continuity that had held everyday life together were no longer dependable. There were practical consequences, and questions that could not be answered immediately.</p>
+ <p>I am not telling this to ask for sympathy. It is the point at which the story changed direction.</p>
+ <p class="pull">The ground shifted. I had to find my footing again.</p></div>
+ <aside class="aside">A CHANGE IN<br>CIRCUMSTANCE—<br>NOT IN HUMAN WORTH</aside>
 </section>
-<section class="dark" id="three">
- <p class="kicker">03 · THE INVENTORY</p><h2>What remained<br>was not <em>nothing.</em></h2>
- <p class="intro">When familiar structures no longer provide certainty, it becomes necessary to take stock—not to deny the losses, but to see the resources that are still real and usable.</p>
- <div class="pillars">
-  <article class="pillar"><small>01</small><h3>Experience</h3><p>Judgment shaped by years of projects, decisions, people and lessons.</p></article>
-  <article class="pillar"><small>02</small><h3>Capability</h3><p>The ability to examine a problem, bring structure to ambiguity and work towards a practical answer.</p></article>
-  <article class="pillar"><small>03</small><h3>Perspective</h3><p>A broader understanding of organisations, constraints, trade-offs and what truly matters.</p></article>
-  <article class="pillar"><small>04</small><h3>Hope</h3><p>Not a prediction that all will be well. A willingness to act while the outcome is still unknown.</p></article>
+
+<section class="scene" id="three">
+ <div class="index">03<small>THE RETURN</small></div>
+ <div class="copy"><p class="kicker">Another chapter took shape</p><h2>Life found<br>another <em>rhythm.</em></h2>
+ <p>Academia became a substantial new chapter. Teaching, research, institutional responsibilities and leadership brought a different setting in which to contribute. The work was meaningful, and it gave professional life another structure.</p>
+ <p>Over time, that chapter too reached a turning point. In August 2026, I left the role of Principal. Once again, a familiar professional arrangement came to an end.</p>
+ <p>This time, the question was not simply how to return to the previous arrangement. I had already experienced more than one professional chapter. Perhaps the next step did not have to reproduce either of them.</p>
+ <p class="pull">A second ending made a larger question impossible to ignore.</p></div>
+ <aside class="aside">A NEW CHAPTER.<br>THEN A NEW<br>DECISION POINT.</aside>
+</section>
+
+<section class="pivot" id="pivot">
+ <p class="kicker">04 · THE TURNING POINT</p>
+ <h2>The question<br>began to <em>change.</em></h2>
+ <p class="statement">“How do I get back to the life I had?” became “What kind of life can I build with what I have learned?”</p>
+ <div class="rule"></div>
+ <p class="detail">This was not a sudden revelation, and it did not remove the need for income, stability or support. It was a change in the problem I was trying to solve. Rather than searching only for another position within an established structure, I began considering whether experience and capability could be made useful across different settings.</p>
+ <p class="detail">That possibility carried risk. Independent work is not an easy escape from uncertainty. It asks for trust, relevance, discipline and the ability to create value repeatedly. But it offered a different way to approach the next chapter.</p>
+ <div class="ghost" aria-hidden="true"></div>
+</section>
+
+<section class="inventory" id="five">
+ <div class="inner"><p class="kicker">05 · THE INVENTORY</p><h2>What remained<br>was <em>usable.</em></h2>
+ <p class="intro">Taking stock did not mean denying what had changed. It meant looking carefully at what had not disappeared—and recognising that some of it could travel beyond a job title or institution.</p>
+ <div class="assets">
+  <article class="asset"><small>01</small><h3>Experience</h3><p>Years of decisions, projects, teams, successes, mistakes and lessons.</p></article>
+  <article class="asset"><small>02</small><h3>Capability</h3><p>The ability to understand difficult problems, create structure and work towards practical answers.</p></article>
+  <article class="asset"><small>03</small><h3>Perspective</h3><p>A wider view of people, organisations, constraints and competing priorities.</p></article>
+  <article class="asset"><small>04</small><h3>Will</h3><p>The willingness to learn again, ask questions and take a step without a guaranteed outcome.</p></article>
  </div>
- <p class="outro">These are not substitutes for income, stability or support. They are assets from which a next step can be designed.</p>
+ <p class="caveat">These are not substitutes for financial security or human support. They are not guarantees. They are starting resources—and they deserve to be put to use.</p>
+ </div>
 </section>
-<section class="interlude">
- <div class="inner"><p class="kicker">A question that stayed</p><h2>What if beginning again<br>is not about <em>starting over?</em></h2>
- <p>When adversity repeats, recovery alone may not be enough. The next task is to learn, adapt and reconsider the structures that leave a person exposed. Resilience can help us return; adaptive capacity asks what should change. And no one should have to prove strength by enduring everything without help.</p>
- <p>There is a phrase I keep turning over: <strong>permanently temporary, temporarily permanent.</strong> Roles, institutions and circumstances can feel fixed until they shift. What endures may be less a title than the capacity to learn, relate, make and contribute.</p>
- <p>I have also entertained personal philosophical questions about continuity and the nature of existence—including whether apparently different phenomena might point toward deeper principles. These remain questions and reflections, not claims of scientific proof.</p>
- <p class="note">Perhaps wisdom is not expecting life to stay still, but learning how to respond without surrendering one's dignity or curiosity.</p>
+
+<section class="reflection">
+ <div class="inner"><p class="kicker">A thought that stayed with me</p><h2>Permanent things<br>may be <em>temporary.</em></h2>
+ <p>Roles can feel permanent until they end. Circumstances can appear temporary and then shape years. Perhaps the phrase is not a contradiction to solve, but a reminder to hold familiar structures with care rather than mistake them for certainties.</p>
+ <p>I have also found myself reflecting on continuity and existence: on the difference between what changes and what, if anything, persists beneath change. Even questions about the soul and the forces that hold the physical world together have crossed my mind. I do not claim these ideas are scientifically equivalent or that I have an answer. They remain questions—part of an ongoing attempt to understand.</p>
+ <p class="thought">Perhaps beginning again is not about finding something that will never change. It is about learning how to meet change without losing one's sense of direction.</p>
  </div><div class="rings" aria-hidden="true"></div>
 </section>
-<section class="chapter" id="four">
- <div class="num">04<small>THE DESIGN SHIFT</small></div>
- <div class="copy"><p class="kicker">A different relationship with work</p><h2>Not simply recovery.<br>A more <em>deliberate design.</em></h2>
- <p>The question gradually became larger than “Which job comes next?” It became: “How can accumulated capability remain useful across changing circumstances—and how can a professional life be made less dependent on a single institutional role?”</p>
- <p>That does not make employment undesirable or independence automatically safer. Consulting has its own uncertainty, commercial pressure and need to earn trust. The shift is an experiment in creating more agency, portability and room to contribute.</p>
- <p>It is a practical response, not a claim that the risk has disappeared.</p>
- <p class="pull">A new structure cannot promise certainty. It can be designed to give uncertainty more than one way in—and more than one way through.</p></div><aside class="side">LESS DEPENDENCE.<br>MORE OPTIONS.<br>ONGOING LEARNING.</aside>
+
+<section class="emergence" id="six">
+ <div class="index">06<small>THE CHOICE</small></div>
+ <div class="copy"><p class="kicker">A direction, not a destination</p><h2>Make what remains<br><em>matter.</em></h2>
+ <p>Syntifics was an identity I had carried for years. Now it began to take a more deliberate shape: an independent consulting practice through which technical depth, structured thinking and practical problem-solving could be brought to organisations that need them.</p>
+ <p>This is not a finished success story, and it is not proof that every setback had a purpose. The work of building trust, finding the right engagements and creating sustainable income is still ahead.</p>
+ <p>But the decision is real. I do not have to recreate the exact life I had before. I can use what I have learned to build a different way of contributing—one step, one relationship and one piece of work at a time.</p>
+ <p class="pull">The past gave me a foundation. The present asks me to use it differently.</p></div>
+ <aside class="aside">NOT A VICTORY LAP.<br>A CONSCIOUS<br>FIRST STEP.</aside>
 </section>
-<section class="chapter alt" id="five">
- <div class="num">05<small>THE EMERGENCE</small></div>
- <div class="copy"><p class="kicker">The birth of Syntifics</p><h2>An idea became<br>a <em>way forward.</em></h2>
- <p>Syntifics began to take shape as an independent consulting identity: a place to bring technical depth, structured thinking and practical problem-solving into work that needs them.</p>
- <p>It is not presented here as a finished success story. It is an early platform, a direction and a commitment to keep making experience useful—to clients, collaborators and, where possible, beyond the immediate transaction.</p>
- <p>There is still work to do: build trust, find the right engagements, create sustainable income and discover what this model can become. The uncertainty is real. So is the decision to begin.</p>
- <p class="pull">Syntifics is not proof that every setback was necessary. It is proof that a next move can be made without pretending the setbacks were easy.</p></div><aside class="side">A BEGINNING.<br>NOT A VICTORY LAP.</aside>
-</section>
-<section class="closing">
- <p class="kicker">The story is still being written</p><h2>I don't know<br>where I am going.</h2><p class="final">But I am <em>on my way.</em></p><hr><small>THE ART OF BEGINNING AGAIN · 2026</small>
+
+<section class="ending">
+ <p class="kicker">The journey continues</p>
+ <h2>I cannot yet<br>see the destination.</h2>
+ <p class="last">But I know what I am carrying.<br>And I have chosen <em>to begin.</em></p>
+ <hr><small>WHAT REMAINS · THE ART OF BEGINNING AGAIN · 2026</small>
 </section>
 </main>
-<footer class="footer"><span>Syntifics · A personal year in reflection</span><span>Not a finished story. A continuing one.</span></footer>
+<footer class="footer"><span>A personal reflection · 2026</span><span>Not a finished story. A continuing one.</span></footer>
 <script>
-(()=>{const b=document.getElementById('bar');let queued=false;function update(){const d=document.documentElement;const max=d.scrollHeight-d.clientHeight;b.style.width=(max>0?Math.min(100,Math.max(0,d.scrollTop/max*100)):0)+'%';queued=false}addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(update)}},{passive:true});addEventListener('resize',update);update()})();
+(()=>{const bar=document.getElementById('bar');let queued=false;function update(){const root=document.documentElement;const max=root.scrollHeight-root.clientHeight;bar.style.width=(max>0?Math.min(100,Math.max(0,root.scrollTop/max*100)):0)+'%';queued=false}addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(update)}},{passive:true});addEventListener('resize',update);update()})();
 </script>
-</body></html>
+</body>
+</html>
