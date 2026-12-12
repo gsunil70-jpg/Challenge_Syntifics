@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">What Remains — The Art of Beginning Again</title>
+<desc id="desc">A solitary figure stands at the edge of a changing landscape, between dark architecture and an open horizon, representing a journey through professional change and personal understanding.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#17232c"/><stop offset=".57" stop-color="#647d8a"/><stop offset="1" stop-color="#d9a16f"/></linearGradient>
+ <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#657b83"/><stop offset="1" stop-color="#17232c"/></linearGradient>
+ <linearGradient id="shade" x2="1"><stop stop-color="#101a22" stop-opacity=".97"/><stop offset=".68" stop-color="#101a22" stop-opacity=".62"/><stop offset="1" stop-color="#101a22" stop-opacity="0"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#f5d4a2" stop-opacity=".95"/><stop offset="1" stop-color="#d69b76" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#sky)"/>
+<circle cx="860" cy="365" r="150" fill="url(#sun)"/>
+<circle cx="860" cy="365" r="24" fill="#f8e2bd"/>
+<path d="M0 410 145 335 280 390 405 320 550 395 690 335 825 400 965 325 1200 390V630H0Z" fill="#536b79" opacity=".8"/>
+<path d="M0 455 160 390 300 440 470 365 620 440 790 380 950 440 1100 370 1200 420V630H0Z" fill="#314a59" opacity=".8"/>
+<path d="M0 490Q210 440 390 490T770 470T1200 465V630H0Z" fill="url(#ground)"/>
+<path d="M0 0H300L300 630H0Z" fill="#101a22" opacity=".92"/>
+<path d="M300 0H390L390 630H300Z" fill="#24333d" opacity=".8"/>
+<path d="M390 0H420L420 630H390Z" fill="#bd805b" opacity=".5"/>
+<path d="M0 480 420 480 565 630H0Z" fill="#101a22" opacity=".42"/>
+<g fill="none" stroke="#d8b38a" stroke-width="1.4" opacity=".72">
+ <path d="M405 90C620 -70 1000 10 1070 270"/>
+ <path d="M445 130C640 -5 950 55 1015 290" opacity=".6"/>
+ <path d="M480 170C650 70 890 115 955 315" opacity=".42"/>
+</g>
+<circle cx="1040" cy="142" r="5" fill="#e3b77f"/>
+<g transform="translate(675 340)">
+ <path d="M-12 0Q0 -15 12 0L16 53H-16Z" fill="#111a21"/>
+ <path d="M-13 50H13L20 108H5L0 72L-5 108H-20Z" fill="#101820"/>
+ <circle cy="-14" r="10" fill="#111a21"/>
+ <path d="M-3 105 0 165 130 206 8 177Z" fill="#101a21" opacity=".45"/>
+</g>
+<rect width="1200" height="630" fill="url(#shade)"/>
+<g fill="#f7f3eb">
+ <text x="72" y="92" font-family="Arial, sans-serif" font-size="17" letter-spacing="5" font-weight="700" fill="#d69b76">A PERSONAL REFLECTION · 2026</text>
+ <text x="72" y="245" font-family="Georgia, serif" font-size="105" letter-spacing="-5">What</text>
+ <text x="72" y="350" font-family="Georgia, serif" font-size="105" font-style="italic" letter-spacing="-5" fill="#b8cbd0">Remains?</text>
+ <path d="M74 392H190" stroke="#bd805b" stroke-width="3"/>
+ <text x="72" y="440" font-family="Arial, sans-serif" font-size="21" letter-spacing="2.2" fill="#f2eee5">THE ART OF BEGINNING AGAIN</text>
+ <text x="72" y="485" font-family="Arial, sans-serif" font-size="16" fill="#d4dadd">A journey through change, continuity and choice</text>
+</g>
+<text x="1128" y="585" text-anchor="end" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#e7e0d4">WHAT REMAINS</text>
+</svg>
