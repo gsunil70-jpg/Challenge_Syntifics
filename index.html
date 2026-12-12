@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#17232c">
-<meta name="description" content="A personal reflection on disruption, continuity and choosing to begin again with what remains.">
+<meta name="description" content="A 2026 year in review: a personal story of disruption, professional change, continuity and beginning again.">
+<meta property="og:title" content="What Remains? — The Art of Beginning Again">
+<meta property="og:description" content="A personal 2026 year in review about what changed, what remained and what comes next.">
+<meta property="og:image" content="assets/project-cover.svg">
+<meta name="twitter:card" content="summary_large_image">
 <title>What Remains — The Art of Beginning Again</title>
 <style>
 :root{--ink:#17232c;--muted:#65727a;--paper:#f5f3ed;--white:#fbfaf6;--blue:#668596;--copper:#bd805b;--line:#d8d7d0;--night:#17232c;--pale:#e5e9e6;--serif:Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
@@ -66,23 +70,69 @@ a:focus-visible{outline:3px solid var(--copper);outline-offset:4px}
 @media(max-width:600px){.top{padding:1rem 1.1rem}.hero{min-height:720px;padding:4.5rem 1.35rem 5rem;align-items:start}.hero h1{font-size:clamp(3.7rem,16vw,5.3rem)}.orbit{width:290px;right:-135px;top:auto;bottom:-35px;transform:none;opacity:.34}.nav{justify-content:flex-start;gap:1.35rem}.scene,.emergence{display:block;padding:4.5rem 1.35rem;min-height:0}.index{margin-bottom:2.4rem}.copy h2,.emergence .copy h2{font-size:clamp(2.8rem,13vw,4.1rem)}.copy p:not(.kicker),.emergence .copy p:not(.kicker){font-size:.96rem}.pivot,.inventory,.reflection{padding:4.5rem 1.35rem}.assets{grid-template-columns:1fr 1fr}.asset{padding:1.1rem .7rem 1.2rem 0}.asset+.asset{padding-left:.7rem}.asset:nth-child(odd){padding-left:0}.asset h3{font-size:1.3rem}.asset p{font-size:.76rem}.inventory h2,.reflection h2{font-size:clamp(2.7rem,12vw,3.8rem)}.ending h2{font-size:clamp(3rem,14vw,4.8rem)}.footer{display:grid;gap:.4rem}}
 @media(orientation:landscape) and (max-height:520px) and (max-width:950px){.hero{min-height:560px;padding-top:3rem;padding-bottom:3rem}.hero h1{font-size:clamp(3.2rem,8vw,5rem)}.orbit{width:36vw;right:-8vw}.scene,.emergence{padding-top:3.5rem;padding-bottom:3.5rem}.pivot,.inventory,.reflection{padding-top:3.5rem;padding-bottom:3.5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 2026 year-in-review timeline and interactive elements */
+.year-review{padding:clamp(4.5rem,9vw,7.5rem) max(7vw,calc((100vw - 1160px)/2));background:#17232c;color:#f4f2ec}
+.year-head{max-width:780px}.year-head .kicker{color:#d69b76}.year-head h2{font-size:clamp(2.8rem,6vw,5.1rem);line-height:1;letter-spacing:-.07em;margin:1rem 0}.year-head h2 em{font-family:var(--serif);font-weight:400;color:#afc4c9}.year-head>p:last-child{max-width:620px;color:#c2cbd0}
+.timeline{list-style:none;padding:0;margin:3rem 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.timeline:before{content:"";position:absolute;top:8px;left:0;right:0;height:1px;background:#61737b}
+.timeline li{position:relative;padding:2rem 1.4rem 0 0;border-top:0}
+.timeline li:before{content:"";position:absolute;top:-1.96rem;left:0;width:12px;height:12px;border-radius:50%;background:#17232c;border:2px solid #afc4c9}
+.timeline li.current:before{background:#bd805b;border-color:#bd805b;box-shadow:0 0 0 6px #bd805b24}
+.time-label{font-size:.59rem;letter-spacing:.14em;font-weight:800;color:#d69b76}
+.timeline h3{font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.2;margin:.7rem 0}
+.timeline li p{font-size:.8rem;line-height:1.65;color:#c2cbd0;margin:0;max-width:250px}
+.timeline-note{font-size:.7rem;color:#91a1a6;margin-top:2.5rem}
+.asset{min-width:0}
+.asset summary{list-style:none;cursor:pointer;display:block;outline-offset:5px}
+.asset summary::-webkit-details-marker{display:none}
+.asset summary:focus-visible{outline:2px solid var(--copper)}
+.asset summary h3{margin:.7rem 0 .35rem}
+.asset summary span{font-size:.63rem;color:#668596;text-decoration:underline;text-underline-offset:3px}
+.asset[open] summary span{color:#9b674a}
+.asset>p{margin:.8rem 0 0!important}
+.asset .retained{font-weight:650;color:#3f6474!important}
+.work-card{margin-top:2.7rem;padding:1.7rem 1.8rem;background:#f5f3ed;color:#17232c;max-width:680px;border-left:3px solid #bd805b}
+.work-card .kicker{margin-top:0;color:#9b674a}
+.work-card h3{font-family:var(--serif);font-weight:400;font-size:2rem;margin:.2rem 0 .6rem}
+.work-card>p:not(.kicker){color:#56616a;font-size:.9rem}
+.work-card ul{padding-left:1.2rem;color:#56616a;font-size:.85rem}
+.work-links{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1.2rem}
+.work-links a{font-size:.72rem;font-weight:800;color:#3f6474}
+.nav a[aria-current="location"]{color:#fff;text-decoration:underline;text-decoration-color:#bd805b;text-underline-offset:6px}
+.footer a{color:#cbd1d2}
+@media(max-width:850px){.year-review{padding-inline:6vw}.timeline{grid-template-columns:repeat(2,1fr);gap:2.5rem 1.5rem}.timeline:before{display:none}.timeline li{padding:1rem 0 0 1.1rem;border-left:1px solid #61737b}.timeline li:before{top:1rem;left:-7px}.asset{border-right:0}}
+@media(max-width:600px){.year-review{padding:4.5rem 1.35rem}.timeline{grid-template-columns:1fr;gap:1.8rem;margin-top:2.2rem}.timeline li{padding:.2rem 0 .2rem 1.1rem}.timeline li:before{top:.4rem}.work-card{padding:1.35rem}.work-links{gap:.8rem 1.1rem}.asset summary h3{font-size:1.3rem}}
+@media(prefers-reduced-motion:reduce){.timeline li,.asset{transition:none}}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#story">Skip to story</a>
-<header class="top"><strong>A PERSONAL REFLECTION <span>· 2026</span></strong><span>A continuing journey</span></header>
+<header class="top"><strong>2026 YEAR IN REVIEW <span>· A PERSONAL STORY</span></strong><span>A continuing journey</span></header>
 <div class="progress" aria-hidden="true"><i id="bar"></i></div>
 <main id="story">
 <section class="hero">
  <div class="hero-copy">
-  <p class="kicker">A story about change, continuity and choice</p>
+  <p class="kicker">2026 · YEAR IN REVIEW · A STORY ABOUT CHANGE, CONTINUITY AND CHOICE</p>
   <h1>What<br><em>Remains?</em></h1>
   <p class="lede">I believed that hard work and experience would provide continuity. Then circumstances changed—and I had to reconsider a future I thought I understood.</p>
-  <p class="support">Only recently have I begun to see that continuity may not depend on recovering the life one had before.</p>
+  <p class="support">A year in which an institutional chapter ended—and a different understanding of professional continuity began to emerge.</p>
   <a class="enter" href="#one">Enter the story <b>↓</b></a>
  </div><div class="orbit" aria-hidden="true"><i></i></div>
 </section>
 <nav class="nav" aria-label="Story chapters"><a href="#one"><b>01</b> The life</a><a href="#two"><b>02</b> The break</a><a href="#three"><b>03</b> A new setting</a><a href="#pivot"><b>04</b> The question</a><a href="#five"><b>05</b> What remained</a><a href="#six"><b>06</b> The choice</a></nav>
+
+<section class="year-review" id="year-review" aria-labelledby="year-title">
+ <div class="year-head"><p class="kicker">THE YEAR, IN CONTEXT</p><h2 id="year-title">2026: a year of <em>transition.</em></h2><p>The events did not all begin this year. But in 2026, the meaning of the journey began to look different.</p></div>
+ <ol class="timeline">
+  <li class="past"><span class="time-label">BEFORE THE DISRUPTION</span><h3>A professional identity takes shape</h3><p>Industrial R&D leadership, accumulated experience and the belief that hard work would provide continuity.</p></li>
+  <li class="past"><span class="time-label">THE YEARS THAT FOLLOWED</span><h3>A different professional setting</h3><p>After the accident and employment loss during recovery, academia became a practical way to continue working. It grew into a substantial chapter, culminating in institutional leadership.</p></li>
+  <li class="current"><span class="time-label">AUGUST 2026</span><h3>The Principal chapter ends</h3><p>Leaving the role of Principal brought the question of what comes next back into focus.</p></li>
+  <li class="current"><span class="time-label">DECEMBER 2026</span><h3>A different question emerges</h3><p>Only in recent days, the possibility becomes clearer: the same person need not recover the same life to continue contributing.</p></li>
+ </ol>
+ <p class="timeline-note">The dates mark events and recognition—not a claim that the meaning was understood at the time.</p>
+</section>
 
 <section class="scene" id="one">
  <div class="index">01<small>THE LIFE</small></div>
@@ -130,10 +180,10 @@ a:focus-visible{outline:3px solid var(--copper);outline-offset:4px}
  <div class="inner"><p class="kicker">05 · THE INVENTORY</p><h2>What remained<br>was <em>usable.</em></h2>
  <p class="intro">Looking back, the move from industry to academics had already shown that experience could cross institutional boundaries. Taking stock now means recognising what can still be carried forward—not as a guarantee, but as material for the next chapter.</p>
  <div class="assets">
-  <article class="asset"><small>01</small><h3>Experience</h3><p>Years of decisions, projects, teams, successes, mistakes and lessons.</p></article>
-  <article class="asset"><small>02</small><h3>Capability</h3><p>The ability to understand difficult problems, create structure and work towards practical answers.</p></article>
-  <article class="asset"><small>03</small><h3>Perspective</h3><p>A wider view of people, organisations, constraints and competing priorities.</p></article>
-  <article class="asset"><small>04</small><h3>Will</h3><p>The willingness to learn again, ask questions and take a step without a guaranteed outcome.</p></article>
+  <details class="asset"><summary><small>01</small><h3>Experience</h3><span>Open to explore</span></summary><p>What changed: the organisations, roles and contexts in which experience was used.</p><p class="retained">What remained: years of decisions, projects, teams, successes, mistakes and lessons.</p></details>
+  <details class="asset"><summary><small>02</small><h3>Capability</h3><span>Open to explore</span></summary><p>What changed: the problems and responsibilities presented by each new setting.</p><p class="retained">What remained: the ability to understand difficult problems, create structure and work towards practical answers.</p></details>
+  <details class="asset"><summary><small>03</small><h3>Perspective</h3><span>Open to explore</span></summary><p>What changed: the people, institutions and priorities that had to be understood.</p><p class="retained">What remained: a wider view of people, organisations, constraints and competing priorities.</p></details>
+  <details class="asset"><summary><small>04</small><h3>Will</h3><span>Open to explore</span></summary><p>What changed: the direction and form of the next professional chapter.</p><p class="retained">What remained: the willingness to learn again, ask questions and take a step without a guaranteed outcome.</p></details>
  </div>
  <p class="caveat">These are not substitutes for financial security or human support. They are not guarantees. They are starting resources—and they deserve to be put to use.</p>
  </div>
@@ -153,7 +203,8 @@ a:focus-visible{outline:3px solid var(--copper);outline-offset:4px}
  <p>Syntifics is an identity I have carried for years. I am now giving it a more deliberate form as an independent consulting practice: a way to apply technical depth, structured thinking and practical problem-solving across organisations, rather than through one institutional position.</p>
  <p>This is not a finished success story, and it is not proof that every setback had a purpose. The work of building trust, finding the right engagements and creating sustainable income remains ahead.</p>
  <p>The choice, however, is real. I do not have to recreate the exact life I had before. I can build a different way of contributing from the experience and judgement I have accumulated.</p>
- <p class="pull">I once thought continuity meant keeping the life I had built. I am beginning to understand that it may mean carrying forward what that life made possible.</p></div>
+ <p class="pull">I once thought continuity meant keeping the life I had built. I am beginning to understand that it may mean carrying forward what that life made possible.</p>
+ <aside class="work-card" aria-labelledby="work-title"><p class="kicker">THE NEXT CHAPTER</p><h3 id="work-title">Work with Syntifics</h3><p>Independent technical consulting for organisations working through complex product and development challenges.</p><ul><li>Formulation and process development</li><li>Scale-up and technology transfer</li><li>Technical project coordination and development strategy</li></ul><div class="work-links"><a href="mailto:syntifics@gmail.com">Email Syntifics</a><a href="https://www.linkedin.com/in/gsunil70/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://syntifics.in/" target="_blank" rel="noopener noreferrer">Syntifics website</a></div></aside></div>
  <aside class="aside">NOT A VICTORY LAP.<br>A CONSCIOUS<br>FIRST STEP.</aside>
 </section>
 
@@ -164,9 +215,29 @@ a:focus-visible{outline:3px solid var(--copper);outline-offset:4px}
  <hr><small>WHAT REMAINS · THE ART OF BEGINNING AGAIN · 2026</small>
 </section>
 </main>
-<footer class="footer"><span>A personal reflection · 2026</span><span>Not a finished story. A continuing one.</span></footer>
+<footer class="footer"><span>What Remains? · 2026 Year in Review</span><span>Not a finished story. A continuing one. · <a href="assets/project-cover.svg">Project cover</a></span></footer>
 <script>
-(()=>{const bar=document.getElementById('bar');let queued=false;function update(){const root=document.documentElement;const max=root.scrollHeight-root.clientHeight;bar.style.width=(max>0?Math.min(100,Math.max(0,root.scrollTop/max*100)):0)+'%';queued=false}addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(update)}},{passive:true});addEventListener('resize',update);update()})();
+(()=> {
+ const bar=document.getElementById('bar');
+ const navLinks=[...document.querySelectorAll('.nav a')];
+ const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+ let queued=false;
+ function update(){const root=document.documentElement;const max=root.scrollHeight-root.clientHeight;bar.style.width=(max>0?Math.min(100,Math.max(0,root.scrollTop/max*100)):0)+'%';queued=false}
+ addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(update)}},{passive:true});
+ addEventListener('resize',update);update();
+ if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){
+     navLinks.forEach(link=>link.removeAttribute('aria-current'));
+     const active=navLinks.find(link=>link.getAttribute('href')==='#'+entry.target.id);
+     if(active)active.setAttribute('aria-current','location');
+    }
+   });
+  },{rootMargin:'-25% 0px -65% 0px',threshold:0});
+  sections.forEach(section=>observer.observe(section));
+ }
+})();
 </script>
 </body>
 </html>

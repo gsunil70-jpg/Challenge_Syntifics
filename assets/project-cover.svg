@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">What Remains? The Art of Beginning Again, 2026</title>
+<desc id="desc">Editorial cover with charcoal typography, slate-blue and copper orbital lines on a warm cream background.</desc>
+<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f3ed"/><stop offset=".58" stop-color="#fbfaf6"/><stop offset="1" stop-color="#e5e9e6"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#paper)"/>
+<g fill="none" stroke-width="2" opacity=".78"><ellipse cx="800" cy="445" rx="610" ry="330" stroke="#668596"/><ellipse cx="800" cy="445" rx="520" ry="270" stroke="#bd805b"/><ellipse cx="800" cy="445" rx="410" ry="205" stroke="#9eafb0"/></g>
+<path d="M270 450 C470 310 980 300 1320 170" fill="none" stroke="#668596" stroke-width="3"/>
+<circle cx="1320" cy="170" r="14" fill="#668596"/>
+<text x="800" y="445" text-anchor="middle" fill="#17232c" font-family="Georgia,serif" font-size="116" letter-spacing="-4">WHAT REMAINS?</text>
+<path d="M390 520 H570 M1030 520 H1210" stroke="#bd805b" stroke-width="2"/>
+<text x="800" y="535" text-anchor="middle" fill="#17232c" font-family="Arial,sans-serif" font-size="30" letter-spacing="7">THE ART OF BEGINNING AGAIN · 2026</text>
+<text x="800" y="790" text-anchor="middle" fill="#65727a" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">A PERSONAL YEAR IN REVIEW</text>
+</svg>
